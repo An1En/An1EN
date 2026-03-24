@@ -46,7 +46,7 @@ I am **Anlen**, an offensive security researcher and Python developer focusing o
 ### 📊 Threat Intelligence (GitHub Stats)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF0000" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=An1En&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF0000" alt="GitHub Stats" />
 </p>
 
 ---
